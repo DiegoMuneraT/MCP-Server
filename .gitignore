@@ -2,3 +2,4 @@
 /.idea
 /app.egg-info
 /uv.lock
+.env
